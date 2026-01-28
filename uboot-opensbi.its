@@ -27,17 +27,17 @@
                         data = /incbin/("./fw_dynamic.bin");
                 };
                 fdt_14 {
-                        description = "x1_orangepi-rv2";
+                        description = "k1x_orangepi-rv2";
                         type = "flat_dt";
                         compression = "none";
-                        data = /incbin/("./x1_orangepi-rv2.dtb");
+                        data = /incbin/("./k1-x_orangepi-rv2.dtb");
                 };
         };
 
         configurations {
                 default = "conf_14";
                 conf_14 {
-                        description = "x1_orangepi-rv2";
+                        description = "k1x_orangepi-rv2";
                         firmware = "opensbi";
                         loadables = "uboot";
                         fdt = "fdt_14";

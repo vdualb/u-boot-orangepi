@@ -403,16 +403,16 @@ config DM_REGULATOR_SPM8XX
 	This config enables implementation of driver-model regulator uclass
 	features for regulators on spm8xx & pm8xx PMICs.
 
-config DM_REGULATOR_KY_HUB
-	tristate "Ky onboard USB hub regulator wrapper support"
+config DM_REGULATOR_SPACEMIT_HUB
+	tristate "Spacemit onboard USB hub regulator wrapper support"
 	depends on DM_REGULATOR
 	help
-	  Say Y here if you want to support onboard usb hubs on Ky
-	  platform. If unsure, say Y when compile for Ky platform.
+	  Say Y here if you want to support onboard usb hubs on Spacemit
+	  platform. If unsure, say Y when compile for Spacemit platform.
 
-config SPL_DM_REGULATOR_KY_HUB
-	tristate "Ky onboard USB hub regulator wrapper support in SPL"
-	depends on SPL_DM_REGULATOR && DM_REGULATOR_KY_HUB
+config SPL_DM_REGULATOR_SPACEMIT_HUB
+	tristate "Spacemit onboard USB hub regulator wrapper support in SPL"
+	depends on SPL_DM_REGULATOR && DM_REGULATOR_SPACEMIT_HUB
 	help
-	  Say Y here if you want to support onboard usb hubs on Ky
+	  Say Y here if you want to support onboard usb hubs on Spacemit
 	  platform in SPL.

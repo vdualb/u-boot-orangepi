@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-2.0+
 /*
- * Copyright (c) 2023 Ky, Inc
+ * Copyright (c) 2023 Spacemit, Inc
  */
 
 #include <config.h>
@@ -13,7 +13,7 @@
 #include <linux/mtd/mtd.h>
 #include <linux/compat.h>
 #include <android_image.h>
-#include <fb_ky.h>
+#include <fb_spacemit.h>
 #include <fastboot-internal.h>
 #include <u-boot/crc.h>
 #include <mapmem.h>
@@ -336,7 +336,7 @@ void fastboot_mtd_flash_write(const char *cmd, void *download_buffer,
 	u64 compare_val = 0;
 
 	printf("Starting fastboot_mtd_flash_write for %s\n", cmd);
-#ifdef CONFIG_KY_FLASH
+#ifdef CONFIG_SPACEMIT_FLASH
 	static struct flash_dev *fdev = NULL;
 
 	if (fdev == NULL){

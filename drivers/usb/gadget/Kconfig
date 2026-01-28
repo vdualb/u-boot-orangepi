@@ -149,8 +149,8 @@ config SDP_LOADADDR
 	hex "Default load address at SDP_WRITE and SDP_JUMP"
 	default 0
 
-config USB2_X1_CI
-	bool "Enable Ky K1x USB2.0 Controller"
+config USB2_K1X_CI
+	bool "Enable Spacemit K1x USB2.0 Controller"
 	select USB_GADGET_DUALSPEED
 	help
 	    K1x's usb controller is an integrated high speed USB 2.0 controller.

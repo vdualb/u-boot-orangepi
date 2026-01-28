@@ -6,7 +6,7 @@
 #include <sbi/riscv_asm.h>
 #include <sbi/riscv_encoding.h>
 #include <sbi_utils/psci/psci.h>
-#include <ky/ky_config.h>
+#include <spacemit/spacemit_config.h>
 
 #define __ALWAYS_STATIC_INLINE  __attribute__((always_inline)) static inline
 
@@ -181,7 +181,7 @@ static inline void csi_flush_l2_cache(bool hw)
 		/* k1pro */
 		if (L2_CACHE_FLUSH_REQUEST_BIT_OFFSET == L2_CACHE_FLUSH_DONE_BIT_OFFSET)
 			while (readl(cr) & (1 << L2_CACHE_FLUSH_DONE_BIT_OFFSET));
-		else /* x1 */ {
+		else /* k1x */ {
 			/* clear the request */
 			while (1) {
 				if ((readl(cr) & (1 << L2_CACHE_FLUSH_DONE_BIT_OFFSET)) == 0)
@@ -210,7 +210,7 @@ static inline void csi_flush_l2_cache_hart(bool hw, int hartid)
 		/* k1pro */
 		if (L2_CACHE_FLUSH_REQUEST_BIT_OFFSET == L2_CACHE_FLUSH_DONE_BIT_OFFSET)
 			while (readl(cr) & (1 << L2_CACHE_FLUSH_DONE_BIT_OFFSET));
-		else /* x1 */ {
+		else /* k1x */ {
 			/* clear the request */
 			while (1) {
 				if ((readl(cr) & (1 << L2_CACHE_FLUSH_DONE_BIT_OFFSET)) == 0)

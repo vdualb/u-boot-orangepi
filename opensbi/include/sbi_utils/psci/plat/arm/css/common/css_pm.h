@@ -4,8 +4,8 @@
 #include <sbi/sbi_types.h>
 #include <sbi_utils/psci/psci.h>
 #include <sbi_utils/psci/plat/arm/common/arm_def.h>
-#include <sbi_utils/psci/plat/arm/board/ky/include/platform_def.h>
-#include <ky/ky_config.h>
+#include <sbi_utils/psci/plat/arm/board/spacemit/include/platform_def.h>
+#include <spacemit/spacemit_config.h>
 
 #define SCMI_DOMAIN_ID_MASK             0xFFFFU
 #define SCMI_CHANNEL_ID_MASK            0xFFFFU

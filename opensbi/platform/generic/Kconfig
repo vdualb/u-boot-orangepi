@@ -52,43 +52,43 @@ config PLATFORM_STARFIVE_JH7110
 	bool "StarFive JH7110 support"
 	default n
 
-config PLATFORM_KY_K1PRO
-	bool "Ky K1pro support"
+config PLATFORM_SPACEMIT_K1PRO
+	bool "Spacemit K1pro support"
 	default n
 
-if PLATFORM_KY_K1PRO
-	config PLATFORM_KY_K1PRO_FPGA
-		bool "Ky K1pro board fpga"
+if PLATFORM_SPACEMIT_K1PRO
+	config PLATFORM_SPACEMIT_K1PRO_FPGA
+		bool "Spacemit K1pro board fpga"
 		default n
 
-	config PLATFORM_KY_K1PRO_QEMU
-		bool "Ky K1pro board qemu"
+	config PLATFORM_SPACEMIT_K1PRO_QEMU
+		bool "Spacemit K1pro board qemu"
 		default n
 
-	config PLATFORM_KY_K1PRO_SIM
-		bool "Ky K1pro board sim"
+	config PLATFORM_SPACEMIT_K1PRO_SIM
+		bool "Spacemit K1pro board sim"
 		default n
 
-	config PLATFORM_KY_K1PRO_VERIFY
-		bool "Ky K1pro board verify"
+	config PLATFORM_SPACEMIT_K1PRO_VERIFY
+		bool "Spacemit K1pro board verify"
 		default n
 endif
 
-config PLATFORM_KY_X1
-	bool "Ky K1x support"
+config PLATFORM_SPACEMIT_K1X
+	bool "Spacemit K1x support"
 	default n
 
-if PLATFORM_KY_X1
-	config PLATFORM_KY_X1_FPGA
-		bool "Ky K1x board fpag"
+if PLATFORM_SPACEMIT_K1X
+	config PLATFORM_SPACEMIT_K1X_FPGA
+		bool "Spacemit K1x board fpag"
 		default n
 
-	config PLATFORM_KY_X1_EVB
-		bool "Ky K1x board evb"
+	config PLATFORM_SPACEMIT_K1X_EVB
+		bool "Spacemit K1x board evb"
 		default n
 
 	config BOOTING_FROM_NO_AI_CORE
-		bool "Ky x1 booting from non-ai core"
+		bool "Spacemit k1x booting from non-ai core"
 		default n
 endif
 

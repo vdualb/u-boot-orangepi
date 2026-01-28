@@ -145,7 +145,7 @@ static const struct udevice_id pxa_pwm_ids[] = {
 	{ }
 };
 
-U_BOOT_DRIVER(ky_pwm) = {
+U_BOOT_DRIVER(spacemit_pwm) = {
 	.name = "pxa_pwm",
 	.id = UCLASS_PWM,
 	.of_match = pxa_pwm_ids,

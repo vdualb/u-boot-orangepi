@@ -748,19 +748,19 @@ config ZYNQ_HISPD_BROKEN
 	help
 	  Set if high speed mode is broken.
 
-config MMC_SDHCI_KY
-	bool "SDHCI support for Ky controller"
+config MMC_SDHCI_SPACEMIT
+	bool "SDHCI support for Spacemit controller"
 	depends on DM_MMC && OF_CONTROL && BLK
 	depends on MMC_SDHCI
 	help
-	  Support for Ky SDHCI host controller on RISCV SoCs platform
+	  Support for Spacemit SDHCI host controller on RISCV SoCs platform
 
 config MMC_SDHCI_X1
 	bool "SDHCI support for the X1 SD/MMC Controller"
 	depends on DM_MMC && BLK
 	depends on MMC_SDHCI
 	help
-	  Support for Ky K1x SDHCI host controller on RISCV SoCs platform
+	  Support for Spacemit K1x SDHCI host controller on RISCV SoCs platform
 
 config MMC_SUNXI
 	bool "Allwinner sunxi SD/MMC Host Controller support"

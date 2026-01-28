@@ -213,17 +213,17 @@ config RESET_DRA7
 	  Support for TI DRA7-RESET subsystem. Basic Assert/Deassert
 	  is supported.
 
-config RESET_KY_K1PRO
-	bool "Support for KY's K1-PRO Reset driver"
+config RESET_SPACEMIT_K1PRO
+	bool "Support for SPACEMIT's K1-PRO Reset driver"
 	depends on DM_RESET
 	help
-	  Support for KY's K1-PRO Reset system. Basic Assert/Deassert
+	  Support for SPACEMIT's K1-PRO Reset system. Basic Assert/Deassert
 	  is supported.
 
-config RESET_KY_X1
-	bool "Support for KY's X1 Reset driver"
+config RESET_SPACEMIT_K1X
+	bool "Support for SPACEMIT's K1X Reset driver"
 	depends on DM_RESET
 	help
-	  Support for KY's X1 Reset system. Basic Assert/Deassert
+	  Support for SPACEMIT's K1X Reset system. Basic Assert/Deassert
 	  is supported.
 endmenu

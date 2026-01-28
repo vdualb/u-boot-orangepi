@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-2.0+
 
-dtb-$(CONFIG_TARGET_KY_X1) += x1_orangepi-rv2.dtb
+dtb-$(CONFIG_TARGET_SPACEMIT_K1X) += k1-x_orangepi-rv2.dtb
 
 include $(srctree)/scripts/Makefile.dts
 

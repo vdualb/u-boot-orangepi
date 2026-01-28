@@ -13,7 +13,7 @@
 #include <sbi_utils/psci/drivers/arm/css/scmi.h>
 #include <sbi_utils/psci/plat/arm/css/common/css_pm.h>
 #include <sbi_utils/psci/plat/arm/common/arm_def.h>
-#include <sbi_utils/psci/plat/arm/board/ky/include/platform_def.h>
+#include <sbi_utils/psci/plat/arm/board/spacemit/include/platform_def.h>
 #include <sbi_utils/psci/plat/common/platform.h>
 #include <../../../psci/psci_private.h>
 

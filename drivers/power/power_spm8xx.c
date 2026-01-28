@@ -5,7 +5,7 @@
 #include <asm/global_data.h>
 #include <linux/bug.h>
 #include <asm/barrier.h>
-#include <power/ky/ky_pmic.h>
+#include <power/spacemit/spacemit_pmic.h>
 
 DECLARE_GLOBAL_DATA_PTR;
 

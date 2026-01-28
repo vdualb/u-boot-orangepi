@@ -1010,7 +1010,7 @@ INPUTS-y += u-boot.img
 endif
 endif
 
-ifeq ($(CONFIG_TARGET_KY_X1),y)
+ifeq ($(CONFIG_TARGET_SPACEMIT_K1X),y)
 INPUTS-y += u-boot-opensbi.itb
 endif
 
@@ -2138,7 +2138,7 @@ System.map:	u-boot
 
 #########################################################################
 
-ifeq ($(CONFIG_TARGET_KY_X1),y)
+ifeq ($(CONFIG_TARGET_SPACEMIT_K1X),y)
 sbi_srcdir := $(CURDIR)/opensbi
 sbi_wrkdir := $(sbi_srcdir)/build
 sbi_bin := $(sbi_wrkdir)/platform/generic/firmware/fw_dynamic.bin

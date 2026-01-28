@@ -10,7 +10,7 @@
 #include <sbi/sbi_platform.h>
 #include <sbi/sbi_hart.h>
 #include <sbi/sbi_console.h>
-#include <ky/ky_config.h>
+#include <spacemit/spacemit_config.h>
 #include "psci_private.h"
 
 /*

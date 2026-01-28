@@ -2640,13 +2640,13 @@ config MMC_SPEED_MODE_SET
 	  include/mmc.h. A speed mode can be set only if it has already
 	  been enabled in the device tree.
 
-menu "ky commands"
+menu "spacemit commands"
 
-config KY_FLASH
-	bool "enable ky flash behavior"
+config SPACEMIT_FLASH
+	bool "enable spacemit flash behavior"
 	default n
 	help
-	  enable ky flash behavior, use for flashing function.
+	  enable spacemit flash behavior, use for flashing function.
 
 config SPL_FASTBOOT
 	bool "Enable SPL Fastboot Mode"

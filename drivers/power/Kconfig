@@ -459,7 +459,7 @@ endif
 
 if SPL_POWER
 
-config SPL_KY_POWER
+config SPL_SPACEMIT_POWER
        bool "Power support in SPL for SPM8XX"
        depends on SPL
        help

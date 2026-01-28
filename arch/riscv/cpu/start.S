@@ -18,7 +18,7 @@
 #include <generated/asm-offsets.h>
 
 #if defined(CONFIG_SPL_BOOTING_NON_AI_CORE_SUPPORT) && defined(CONFIG_SPL_BUILD)
-#include <configs/x1.h>
+#include <configs/k1-x.h>
 #endif
 
 #ifdef CONFIG_32BIT

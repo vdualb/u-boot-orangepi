@@ -1,8 +1,8 @@
 # SPDX-License-Identifier: GPL-2.0+
 #
-# Copyright (c) 2023 Ky, Inc
+# Copyright (c) 2023 Spacemit, Inc
 
-config KY_X60
+config SPACEMIT_X60
 	bool
 	select SUPPORT_SPL
 	select RAM

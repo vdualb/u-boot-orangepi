@@ -1337,7 +1337,7 @@ int detect_blk_dev_or_partition_exist(char *blk_name, int blk_index, const char 
 
 	dev_desc = blk_get_dev(blk_name, blk_index);
 	if (!dev_desc) {
-		//pr_info("Cannot find blk device\n");
+		pr_info("Cannot find blk device\n");
 		return -1;
 	}
 

@@ -9,7 +9,7 @@
   },
   "info": {
     "arch": "RISCV64",
-    "description": "spacemit x1 eMMC bootinfo image"
+    "description": "spacemit k1x eMMC bootinfo image"
   },
   "image": [
     {

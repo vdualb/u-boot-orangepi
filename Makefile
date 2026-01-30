@@ -2146,7 +2146,6 @@ sbi_bin := $(sbi_wrkdir)/platform/generic/firmware/fw_dynamic.bin
 $(sbi_bin): u-boot.bin
 	CROSS_COMPILE="$(CROSS_COMPILE)" PLATFORM_DEFCONFIG=k1_defconfig PLATFORM=generic ${MAKE} -C $(sbi_srcdir)
 	mv $(sbi_bin) .
-	rm -rf $(sbi_wrkdir)
 
 u-boot-opensbi.itb: uboot-opensbi.its $(sbi_bin)
 	tools/mkimage -f uboot-opensbi.its -r u-boot-opensbi.itb

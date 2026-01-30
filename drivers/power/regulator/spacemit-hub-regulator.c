@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: GPL-2.0
 /*
  * spacemit-hubpwr-regulator.c -
- * 		Regulator Wrapper for Spacemit k1x onboard usb hub
+ * 		Regulator Wrapper for Spacemit k1-x onboard usb hub
  *
  * Copyright (c) 2023 Spacemit Co., Ltd.
  *

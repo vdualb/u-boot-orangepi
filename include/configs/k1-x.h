@@ -25,7 +25,7 @@
 #define CONFIG_GATEWAYIP	10.0.92.1
 #define CONFIG_NETMASK		255.255.255.0
 
-#define DEFAULT_PRODUCT_NAME	"x1_deb1"
+#define DEFAULT_PRODUCT_NAME	"k1-x_deb1"
 
 #define DDR_TRAINING_DATA_BASE	(0xc0832000)
 
@@ -224,7 +224,7 @@ struct boot_storage_op
 	"eeprom_i2c_index=" __stringify(K1_DEFALT_EEPROM_I2C_INDEX) "\0" \
 	"eeprom_pin_group=" __stringify(K1_DEFALT_EEPROM_PIN_GROUP) "\0"
 
-/*if env not use for spl, please define to board/spacemit/k1x/k1x.env */
+/*if env not use for spl, please define to board/spacemit/k1-x/k1-x.env */
 #define CONFIG_EXTRA_ENV_SETTINGS \
 	"stdout_flash=serial,vidconsole\0" \
 	"kernel_comp_addr_r=" __stringify(CONFIG_SYS_LOAD_ADDR) "\0" \

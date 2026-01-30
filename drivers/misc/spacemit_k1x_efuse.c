@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: GPL-2.0
 /*
- * spacemit_k1x_efuse.c - Spacemit k1x efuse
+ * spacemit_k1x_efuse.c - Spacemit k1-x efuse
  *
- * Copyright (c) 2024 Ky Co., Ltd.
+ * Copyright (c) 2024 Spacemit Co., Ltd.
  *
  */
 

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-2.0
 /*
- * spacemit-onboard-hub.c - Spacemit k1x onboard usb hub
+ * spacemit-onboard-hub.c - Spacemit k1-x onboard usb hub
  *
  * Copyright (c) 2023 Spacemit Co., Ltd.
  *

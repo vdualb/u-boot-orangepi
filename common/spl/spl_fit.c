@@ -254,6 +254,8 @@ static int spl_load_fit_image(struct spl_load_info *info, ulong sector,
 	ulong flush_dcache_addr;
 	ulong flush_lenth;
 
+	pr_debug("LOLOL Inside %s\n", __func__);
+	
 	if (IS_ENABLED(CONFIG_SPL_FPGA) ||
 	    (IS_ENABLED(CONFIG_SPL_OS_BOOT) && IS_ENABLED(CONFIG_SPL_GZIP))) {
 		if (fit_image_get_type(fit, node, &type))

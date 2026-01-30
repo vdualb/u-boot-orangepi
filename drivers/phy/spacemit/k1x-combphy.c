@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-2.0
 /*
- * phy-spacemit-k1x-combphy.c - Spacemit k1x combo PHY for USB3 and PCIE
+ * phy-spacemit-k1x-combphy.c - Spacemit k1-x combo PHY for USB3 and PCIE
  *
  * Copyright (c) 2023 Spacemit Co., Ltd.
  *

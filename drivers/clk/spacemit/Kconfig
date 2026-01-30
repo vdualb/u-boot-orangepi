@@ -9,7 +9,7 @@ config SPACEMIT_K1PRO_CCU
 	  Build the driver for Spacemit K1pro Clock Driver.
 
 config SPACEMIT_K1X_CCU
-        tristate "Clock support for Spacemit K1x SoCs"
+        tristate "Clock support for Spacemit k1x SoCs"
         select CLK
         select CLK_CCF
         help

@@ -52,7 +52,7 @@ void _wakeup_non_ai_core(struct spl_image_info *spl_image)
 	unsigned int val;
 	unsigned long start, end, size = 2048;
 
-	if (readl((unsigned int *)X1_PMU_CORE_STATUS_REGISTER) &
+	if (readl((unsigned int *)K1X_PMU_CORE_STATUS_REGISTER) &
 			(1 << K1X_NON_AI_CORE4_C2_STATUS_BIT)) {
 
 		/* flush the cache of spl_image */

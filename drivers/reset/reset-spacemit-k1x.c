@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-2.0+
 /*
- * Driver for reset of spacemit x1 in uboot
+ * Driver for reset of spacemit k1x in uboot
  *
  * Copyright (C) 2023 Spacemit
  */

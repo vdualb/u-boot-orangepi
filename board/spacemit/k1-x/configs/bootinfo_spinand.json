@@ -9,7 +9,7 @@
   },
   "info": {
     "arch": "RISCV64",
-    "description": "spacemit x1 spinand bootinfo image"
+    "description": "spacemit k1x spinand bootinfo image"
   },
   "image": [
     {

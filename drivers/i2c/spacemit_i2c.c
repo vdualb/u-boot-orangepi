@@ -647,7 +647,7 @@ static const struct udevice_id spacemit_i2c_ids[] = {
 	{ }
 };
 
-U_BOOT_DRIVER(i2c_ky) = {
+U_BOOT_DRIVER(i2c_spacemit) = {
 	.name	= "i2c_ky",
 	.id	= UCLASS_I2C,
 	.of_match = spacemit_i2c_ids,

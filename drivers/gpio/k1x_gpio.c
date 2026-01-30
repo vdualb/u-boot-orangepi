@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-2.0
 /*
- * spacemit x1 gpio driver
+ * spacemit k1x gpio driver
  *
  * Copyright (C) 2023 Spacemit
  *
@@ -141,7 +141,7 @@ static int _gpio_get_value(unsigned gpio)
 /**
  * k1x_get_gpio_pctrl_mapping() - get associated pinctrl pin from gpio pin
  *
- * @plat: x1 GPIO device
+ * @plat: k1x GPIO device
  * @gpio: GPIO pin
  */
 static int k1x_get_pctrl_from_gpio(struct k1x_gpio_plat *plat, u32 gpio, u32 *pctrl_pin)
@@ -287,7 +287,7 @@ static const struct dm_gpio_ops gpio_k1x_ops = {
 	.get_value		= k1x_gpio_get_value,
 	.set_value		= k1x_gpio_set_value,
 };
-U_BOOT_DRIVER(gpio_x1) = {
+U_BOOT_DRIVER(gpio_k1x) = {
 	.name	= "gpio_x1",
 	.id	= UCLASS_GPIO,
 	.ops	= &gpio_k1x_ops,

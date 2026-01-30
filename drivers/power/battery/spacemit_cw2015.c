@@ -310,7 +310,7 @@ static int cw2015_probe(struct udevice *dev)
 }
 
 static const struct udevice_id cw2015_ids[] = {
-	{ .compatible = "ky,cw2015", .data = 0 },
+	{ .compatible = "spacemit,cw2015", .data = 0 },
 	{ }
 };
 

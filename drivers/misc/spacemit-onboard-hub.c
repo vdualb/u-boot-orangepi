@@ -78,12 +78,12 @@ static int spacemit_hub_bind(struct udevice *dev)
 }
 
 static const struct udevice_id spacemit_hub_ids[] = {
-	{.compatible = "ky,usb3-hub",},
+	{.compatible = "spacemit,usb3-hub",},
 	{ /* sentinel */ }
 };
 
 U_BOOT_DRIVER(spacemit_onboard_hub) = {
-	.name	= "ky_onboard_hub",
+	.name	= "spacemit_onboard_hub",
 	.id	= UCLASS_MISC,
 	.of_match = spacemit_hub_ids,
 	.bind = spacemit_hub_bind,

@@ -643,12 +643,12 @@ static const struct dm_i2c_ops spacemit_i2c_ops = {
 };
 
 static const struct udevice_id spacemit_i2c_ids[] = {
-	{ .compatible = "ky,i2c" },
+	{ .compatible = "spacemit,i2c" },
 	{ }
 };
 
 U_BOOT_DRIVER(i2c_spacemit) = {
-	.name	= "i2c_ky",
+	.name	= "i2c_spacemit",
 	.id	= UCLASS_I2C,
 	.of_match = spacemit_i2c_ids,
 	.bind	= spacemit_i2c_bind,

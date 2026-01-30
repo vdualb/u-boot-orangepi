@@ -9,7 +9,7 @@
 #include "k1-x_pm853.dtsi"
 
 / {
-	model = "ky x1 spl";
+	model = "spacemit x1 spl";
 
 	chosen {
 		stdout-path = "serial0:115200n8";

@@ -153,7 +153,7 @@ static struct pm_domain_desc k1x_pm_domain_desc[] = {
 };
 
 static const struct udevice_id spacemit_power_domain_of_match[] = {
-	{ .compatible = "ky,x1-pm-domain", .data = (ulong)k1x_pm_domain_desc, },
+	{ .compatible = "spacemit,k1x-pm-domain", .data = (ulong)k1x_pm_domain_desc, },
 	{ /* sentinel */ }
 };
 
@@ -375,7 +375,7 @@ static struct power_domain_ops spacemit_power_domain_ops = {
 };
 
 U_BOOT_DRIVER(spacemit_pm_domains) = {
-	.name = "ky-x1-pm-domains",
+	.name = "spacemit-k1x-pm-domains",
 	.id = UCLASS_POWER_DOMAIN,
 	.of_match = spacemit_power_domain_of_match,
 	.probe = spacemit_power_domain_probe,

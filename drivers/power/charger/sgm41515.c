@@ -377,7 +377,7 @@ static int sgm41515_probe(struct udevice *dev)
 }
 
 static const struct udevice_id sgm41515_ids[] = {
-	{ .compatible = "ky,sgm41515", .data = 0 },
+	{ .compatible = "spacemit,sgm41515", .data = 0 },
 	{ }
 };
 

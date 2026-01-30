@@ -757,7 +757,7 @@ static int pcie_dw_k1x_of_to_plat(struct udevice *dev)
 		return -EINVAL;
 
 	/* Get the PMU base address */
-	pcie->base = (void *)dev_read_addr_name(dev, "x1_conf");
+	pcie->base = (void *)dev_read_addr_name(dev, "k1x_conf");
 	if ((fdt_addr_t)pcie->base == FDT_ADDR_T_NONE)
 		return -EINVAL;
 
@@ -776,7 +776,7 @@ static int pcie_dw_k1x_of_to_plat(struct udevice *dev)
 	if ((fdt_addr_t)pcie->phy0_addr == FDT_ADDR_T_NONE)
 		return -EINVAL;
 
-	ret = dev_read_u32(dev, "x1,pcie-port", &pcie->port_id);
+	ret = dev_read_u32(dev, "k1x,pcie-port", &pcie->port_id);
 	if (ret)
 		return ret;
 
@@ -801,12 +801,12 @@ static const struct dm_pci_ops pcie_dw_k1x_ops = {
 };
 
 static const struct udevice_id pcie_dw_k1x_ids[] = {
-	{ .compatible = "x1,dwc-pcie" },
+	{ .compatible = "k1x,dwc-pcie" },
 	{ }
 };
 
 U_BOOT_DRIVER(pcie_dw_k1x) = {
-	.name			= "pcie_dw_x1",
+	.name			= "pcie_dw_k1x",
 	.id			= UCLASS_PCI,
 	.of_match		= pcie_dw_k1x_ids,
 	.ops			= &pcie_dw_k1x_ops,

@@ -65,7 +65,7 @@ static int ehci_mv_probe(struct udevice *dev)
 
 	dev_info(dev, "ehci_mv_probe Enter ... \n");
 
-	apmu_node = ofnode_by_compatible(ofnode_null(), "ky,x1-pm-domain");
+	apmu_node = ofnode_by_compatible(ofnode_null(), "spacemit,k1x-pm-domain");
 	if (ofnode_valid(apmu_node)) {
 		priv->apmu_base = (void*)ofnode_get_addr_index(apmu_node, 1);
 	} else {
@@ -164,12 +164,12 @@ static int ehci_usb_remove(struct udevice *dev)
 }
 
 static const struct udevice_id ehci_mv_ids[] = {
-	{ .compatible = "ky,mv-ehci" },
+	{ .compatible = "spacemit,mv-ehci" },
 	{ }
 };
 
 U_BOOT_DRIVER(ehci_generic) = {
-	.name	= "ehci_x1_ci",
+	.name	= "ehci_k1x_ci",
 	.id	= UCLASS_USB,
 	.of_match = ehci_mv_ids,
 	.probe = ehci_mv_probe,

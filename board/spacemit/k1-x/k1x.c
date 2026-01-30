@@ -1285,7 +1285,7 @@ int ft_board_setup(void *blob, struct bd_info *bd)
 {
 	struct fdt_memory mem;
 	static const struct node_info nodes[] = {
-		{ "ky,x1-qspi", MTD_DEV_TYPE_NOR, },  /* SPI flash */
+		{ "spacemit,k1x-qspi", MTD_DEV_TYPE_NOR, },  /* SPI flash */
 	};
 
 	/* update MTD partition info for nor boot */

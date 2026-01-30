@@ -453,12 +453,12 @@ static const struct dm_spi_ops k1x_spi_ops = {
 };
 
 static const struct udevice_id k1x_spi_ids[] = {
-	{ .compatible = "ky,x1-spi" },
+	{ .compatible = "spacemit,k1x-spi" },
 	{ }
 };
 
 U_BOOT_DRIVER(k1x_spi) = {
-	.name = "x1_spi",
+	.name = "k1x_spi",
 	.id = UCLASS_SPI,
 	.of_match = k1x_spi_ids,
 	.ops = &k1x_spi_ops,

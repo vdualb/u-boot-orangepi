@@ -212,7 +212,7 @@ static const struct dm_regulator_ops spacemit_hub_regulator_ops = {
 };
 
 static const struct udevice_id spacemit_hub_regulator_ids[] = {
-	{.compatible = "ky,usb-hub",},
+	{.compatible = "spacemit,usb-hub",},
 	{ },
 };
 

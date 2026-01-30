@@ -1676,7 +1676,7 @@ static const struct udevice_id eqos_ids[] = {
 
 #if IS_ENABLED(CONFIG_DWC_ETH_QOS_SPACEMIT)
 	{
-		.compatible = "ky,k1pro-dwmac-eqos",
+		.compatible = "spacemit,k1pro-dwmac-eqos",
 		.data = (ulong)&eqos_spacemit_config
 	},
 #endif

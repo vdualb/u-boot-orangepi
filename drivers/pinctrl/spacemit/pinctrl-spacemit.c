@@ -39,7 +39,7 @@ static int spacemit_pinctrl_set_state(struct udevice *dev, struct udevice *confi
 	dev_dbg(dev, "%s: %s\n", __func__, config->name);
 	pin_size = SPACEMIT_PIN_SIZE;
 
-	prop = fdt_getprop(gd->fdt_blob, node, "ky,pins", &size);
+	prop = fdt_getprop(gd->fdt_blob, node, "spacemit,pins", &size);
 	if (!prop) {
 		dev_err(dev, "No spacemit,pins property in node %s\n", config->name);
 		return -EINVAL;
@@ -55,7 +55,7 @@ static int spacemit_pinctrl_set_state(struct udevice *dev, struct udevice *confi
 	if (!pin_data)
 		return -ENOMEM;
 
-	if (fdtdec_get_int_array(gd->fdt_blob, node, "ky,pins",
+	if (fdtdec_get_int_array(gd->fdt_blob, node, "spacemit,pins",
 				 pin_data, size >> 2)) {
 		dev_err(dev, "Error reading pin data.\n");
 		devm_kfree(dev, pin_data);

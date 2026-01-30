@@ -351,12 +351,12 @@ static const struct dm_display_ops spacemit_hdmi_ops = {
 };
 
 static const struct udevice_id spacemit_hdmi_ids[] = {
-	{ .compatible = "ky,hdmi" },
+	{ .compatible = "spacemit,hdmi" },
 	{ }
 };
 
 U_BOOT_DRIVER(spacemit_hdmi) = {
-	.name = "ky_hdmi",
+	.name = "spacemit_hdmi",
 	.id = UCLASS_DISPLAY,
 	.of_match = spacemit_hdmi_ids,
 	.ops = &spacemit_hdmi_ops,

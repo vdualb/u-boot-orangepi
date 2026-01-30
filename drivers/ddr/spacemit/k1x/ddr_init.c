@@ -180,12 +180,12 @@ static int spacemit_ddr_probe(struct udevice *dev)
 }
 
 static const struct udevice_id spacemit_ddr_ids[] = {
-	{ .compatible = "ky,ddr-ctl" },
+	{ .compatible = "spacemit,ddr-ctl" },
 	{}
 };
 
 U_BOOT_DRIVER(spacemit_ddr) = {
-	.name = "ky_ddr_ctrl",
+	.name = "spacemit_ddr_ctrl",
 	.id = UCLASS_RAM,
 	.of_match = spacemit_ddr_ids,
 	.probe = spacemit_ddr_probe,

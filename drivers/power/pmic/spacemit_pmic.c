@@ -54,9 +54,9 @@ static struct dm_pmic_ops pm8xx_ops = {
 };
 
 static const struct udevice_id pm8xx_ids[] = {
-	{ .compatible = "ky,spm8821", .data = (ulong)&spm8821_regulator_match_data, },
-	{ .compatible = "ky,pm853", .data = (ulong)&pm853_regulator_match_data, },
-	{ .compatible = "ky,sy8810l", .data = (ulong)&sy8810l_regulator_match_data, },
+	{ .compatible = "spacemit,spm8821", .data = (ulong)&spm8821_regulator_match_data, },
+	{ .compatible = "spacemit,pm853", .data = (ulong)&pm853_regulator_match_data, },
+	{ .compatible = "spacemit,sy8810l", .data = (ulong)&sy8810l_regulator_match_data, },
 	{ }
 };
 
@@ -104,7 +104,7 @@ static int pm8xx_bind(struct udevice *dev)
 #endif
 
 U_BOOT_DRIVER(spacemit_pm8xx) = {
-	.name = "ky_pm8xx",
+	.name = "spacemit_pm8xx",
 	.id = UCLASS_PMIC,
 	.of_match = pm8xx_ids,
 #if CONFIG_IS_ENABLED(PMIC_CHILDREN)

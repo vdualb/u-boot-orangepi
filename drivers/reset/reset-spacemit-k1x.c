@@ -519,12 +519,12 @@ const struct reset_ops k1x_reset_ops = {
 };
 
 static const struct udevice_id k1x_reset_ids[] = {
-	{ .compatible = "ky,x1-reset", },
+	{ .compatible = "spacemit,k1x-reset", },
 	{},
 };
 
 U_BOOT_DRIVER(k1x_reset) = {
-	.name		= "ky,x1-reset",
+	.name		= "spacemit,k1x-reset",
 	.id		= UCLASS_RESET,
 	.ops		= &k1x_reset_ops,
 	.of_match = k1x_reset_ids,

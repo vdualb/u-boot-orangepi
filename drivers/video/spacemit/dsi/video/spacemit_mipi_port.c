@@ -468,7 +468,7 @@ int lcd_mipi_probe(void)
 }
 
 static const struct udevice_id spacemit_panel_ids[] = {
-        { .compatible = "ky,panel" },
+        { .compatible = "spacemit,panel" },
         { }
 };
 
@@ -563,7 +563,7 @@ static int spacemit_panel_of_to_plat(struct udevice *dev)
 }
 
 U_BOOT_DRIVER(spacemit_panel) = {
-        .name   = "ky-panel",
+        .name   = "spacemit-panel",
         .id     = UCLASS_NOP,
         .of_to_plat     = spacemit_panel_of_to_plat,
         .of_match = spacemit_panel_ids,

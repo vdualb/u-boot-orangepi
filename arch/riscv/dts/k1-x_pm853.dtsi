@@ -7,7 +7,7 @@
 	status = "okay";
 
 	pm853: pmic@31 {
-		compatible = "ky,pm853";
+		compatible = "spacemit,pm853";
 		reg = <0x31>;
 		bus = <8>;
 		u-boot,dm-spl;
@@ -231,7 +231,7 @@
 	};
 
 	sy8810l: sy8810l@70 {
-		compatible = "ky,sy8810l";
+		compatible = "spacemit,sy8810l";
 		reg = <0x70>;
 		bus = <8>;
 		u-boot,dm-spl;

@@ -486,7 +486,7 @@ struct spacemit_dpu_driverdata dpu_driverdata = {
 };
 
 static const struct udevice_id spacemit_dc_ids[] = {
-	{ .compatible = "ky,dpu",
+	{ .compatible = "spacemit,dpu",
 	  .data = (ulong)&dpu_driverdata },
 	{ }
 };
@@ -507,7 +507,7 @@ int spacemit_dpu_bind(struct udevice *dev)
 }
 
 U_BOOT_DRIVER(spacemit_dpu) = {
-	.name	= "ky_dpu",
+	.name	= "spacemit_dpu",
 	.id	= UCLASS_VIDEO,
 	.of_match = spacemit_dc_ids,
 	.ops	= &spacemit_dpu_ops,

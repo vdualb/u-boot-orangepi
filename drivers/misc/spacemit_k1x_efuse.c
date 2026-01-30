@@ -451,12 +451,12 @@ static int spacemit_efuse_of_to_plat(struct udevice *dev)
 }
 
 static const struct udevice_id spacemit_efuse_ids[] = {
-	{ .compatible = "ky,x1-efuse" },
+	{ .compatible = "spacemit,k1x-efuse" },
 	{}
 };
 
 U_BOOT_DRIVER(spacemit_k1x_efuse) = {
-	.name = "ky_x1_efuse",
+	.name = "spacemit_k1x_efuse",
 	.id = UCLASS_MISC,
 	.of_match = spacemit_efuse_ids,
 	.of_to_plat = spacemit_efuse_of_to_plat,

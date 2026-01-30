@@ -101,7 +101,7 @@ static int mv_usb_phy_power_off(struct phy *phy)
 static int mv_usb_phy_probe(struct udevice *dev)
 {
 	struct mv_usb_phy_priv *priv = dev_get_priv(dev);
-	dev_info(dev, "x1-ci-usb-phy-probe: Enter...\n");
+	dev_info(dev, "k1x-ci-usb-phy-probe: Enter...\n");
 	priv->phy_base = (void*)dev_read_addr(dev);
 	if (priv->phy_base == NULL){
 		dev_err(dev, "cannot get phy base addr");
@@ -111,7 +111,7 @@ static int mv_usb_phy_probe(struct udevice *dev)
 }
 
 static const struct udevice_id mv_usb_phy_ids[] = {
-	{.compatible = "ky,usb2-phy",},
+	{.compatible = "spacemit,usb2-phy",},
 	{ /* sentinel */ }
 };
 

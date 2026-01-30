@@ -190,12 +190,12 @@ static struct wdt_ops spacemit_wdt_ops = {
 };
 
 static const struct udevice_id spacemit_wdt_ids[] = {
-	{ .compatible = "ky,x1-wdt" },
+	{ .compatible = "spacemit,k1x-wdt" },
 	{ /* sentinel */ }
 };
 
 U_BOOT_DRIVER(spacemit_wdt) = {
-	.name = "ky_wdt",
+	.name = "spacemit_wdt",
 	.id = UCLASS_WDT,
 	.of_match = spacemit_wdt_ids,
 	.probe = spacemit_wdt_probe,

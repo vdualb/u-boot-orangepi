@@ -1193,7 +1193,7 @@ static int dwc2_udc_otg_remove(struct udevice *dev)
 
 static const struct udevice_id dwc2_udc_otg_ids[] = {
 	{ .compatible = "snps,dwc2" },
-	{ .compatible = "ky,k1-pro-usb",
+	{ .compatible = "spacemit,k1-pro-usb",
 	  .data = (ulong)dwc2_set_spacemit_hsotg_params },
 	{ .compatible = "brcm,bcm2835-usb" },
 	{ .compatible = "st,stm32mp15-hsotg",

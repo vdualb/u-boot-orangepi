@@ -1754,12 +1754,12 @@ out:
 }
 
 static const struct udevice_id ccu_clk_ids[] = {
-	{ .compatible = "ky,x1-ccu" },
+	{ .compatible = "spacemit,k1x-ccu" },
 	{ },
 };
 
 U_BOOT_DRIVER(spacemit_k1x_ccu) = {
-	.name = "x1-ccu",
+	.name = "k1x-ccu",
 	.id = UCLASS_CLK,
 	.of_match = ccu_clk_ids,
 	.ops = &ccu_clk_ops,

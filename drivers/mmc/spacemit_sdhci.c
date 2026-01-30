@@ -492,14 +492,14 @@ const struct spacemit_sdhci_driver_data spacemit_sdhci_drv_data = {
 };
 
 static const struct udevice_id spacemit_sdhci_ids[] = {
-	{ .compatible = "ky,x1-sdhci",
+	{ .compatible = "spacemit,k1x-sdhci",
 	  .data = (ulong)&spacemit_sdhci_drv_data,
 	},
 	{ }
 };
 
 U_BOOT_DRIVER(spacemit_sdhci_drv) = {
-	.name		= "ky_sdhci",
+	.name		= "spacemit_sdhci",
 	.id		= UCLASS_MMC,
 	.of_match	= spacemit_sdhci_ids,
 	.of_to_plat = spacemit_sdhci_of_to_plat,

@@ -126,12 +126,12 @@ static int spacemit_sdhci_bind(struct udevice *dev)
 }
 
 static const struct udevice_id spacemit_sdhci_ids[] = {
-	{ .compatible = "ky,k1-pro-sdhci" },
+	{ .compatible = "spacemit,k1-pro-sdhci" },
 	{ }
 };
 
 U_BOOT_DRIVER(spacemit_sdhci_drv) = {
-	.name		= "ky_sdhci",
+	.name		= "spacemit_sdhci",
 	.id		= UCLASS_MMC,
 	.of_match	= spacemit_sdhci_ids,
 	.ops		= &spacemit_mmc_ops,

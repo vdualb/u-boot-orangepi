@@ -8,7 +8,7 @@
 #include <dt-bindings/phy/phy.h>
 
 / {
-	compatible = "ky,x1", "riscv";
+	compatible = "spacemit,k1x", "riscv";
 	#address-cells = <2>;
 	#size-cells = <2>;
 
@@ -202,7 +202,7 @@
 		};
 
 		ccu: clock-controller@d4050000 {
-			compatible = "ky,x1-ccu";
+			compatible = "spacemit,k1x-ccu";
 			reg = <0x0 0xd4050000 0x0 0x209c>,
 				<0x0 0xd4282800 0x0 0x400>,
 				<0x0 0xd4015000 0x0 0x1000>,
@@ -221,7 +221,7 @@
 		};
 
 		reset: reset-controller@d4050000 {
-			compatible = "ky,x1-reset";
+			compatible = "spacemit,k1x-reset";
 			reg = <0x0 0xd4050000 0x0 0x209c>,
 				<0x0 0xd4282800 0x0 0x400>,
 				<0x0 0xd4015000 0x0 0x1000>,
@@ -256,7 +256,7 @@
 		};
 
 		gpio: gpio@d4019000 {
-			compatible = "ky,x1-gpio";
+			compatible = "spacemit,k1x-gpio";
 			reg = <0x0 0xd4019000 0x0 0x800>;
 			gpio-controller;
 			gpio-count = <128>;
@@ -284,7 +284,7 @@
 		};
 
                 pmu: power-management@0 {
-			compatible = "ky,x1-pm-domain";
+			compatible = "spacemit,k1x-pm-domain";
 			reg = <0x0 0xd4050000 0x0 0x3004>, <0x0 0xd4282800 0x0 0x400>;
 			#power-domain-cells = <1>;
                 };
@@ -298,12 +298,12 @@
 		};
 
 		dramc: ddr@c0000000 {
-			compatible = "ky,ddr-ctl";
+			compatible = "spacemit,ddr-ctl";
 			reg = <0x00000000 0xC0000000 0x00000000 0x00400000>;
 		};
 
 		eth0: ethernet@cac80000 {
-			compatible = "ky,x1-emac";
+			compatible = "spacemit,k1x-emac";
 			reg = <0x00000000 0xCAC80000 0x00000000 0x00000420>;
 			ctrl-reg = <0x3e4>;
 			dline-reg = <0x3e8>;
@@ -315,7 +315,7 @@
 		};
 
 		udc: udc@c0900100 {
-			compatible = "ky,mv-udc";
+			compatible = "spacemit,mv-udc";
 			reg = <0x0 0xc0900100 0x0 0x4000>;
 			interrupts = <105>;
 			interrupt-parent = <&intc>;
@@ -323,22 +323,22 @@
 		};
 
 		usbphy1: usbphy1@c09c0000 {
-			compatible = "ky,usb2-phy";
+			compatible = "spacemit,usb2-phy";
 			reg = <0x0 0xc09c0000 0x0 0x200>;
-			ky,phy-name = "mv-usb-phy";
-			ky,pll-lock-bypass;
+			spacemit,phy-name = "mv-usb-phy";
+			spacemit,pll-lock-bypass;
 			clocks = <&ccu CLK_USB_P1>;
 			#phy-cells = <0>;
 			status = "disabled";
 		};
 
 		ehci1: ehci1@c0980100 {
-			compatible = "ky,mv-ehci";
+			compatible = "spacemit,mv-ehci";
 			reg = <0x0 0xc0980100 0x0 0x4000>;
 			interrupts = <118>;
 			interrupt-parent = <&intc>;
-			ky,ehci-name = "mv-ehci";
-			ky,otg-force-a-bus-req;
+			spacemit,ehci-name = "mv-ehci";
+			spacemit,otg-force-a-bus-req;
 			resets = <&reset RESET_USBP1_AXI>;
 			clocks = <&ccu CLK_USB_P1>;
 			phys = <&usbphy1>;
@@ -346,7 +346,7 @@
 		};
 
 		combphy: phy@c0b10000{
-			compatible = "ky,x1-combphy";
+			compatible = "spacemit,k1x-combphy";
 			reg = <0x0 0xc0b10000 0x0 0x800>,
 				  <0x0 0xd4282910 0x0 0x400>;
 			reg-names = "puphy", "phy_sel";
@@ -357,17 +357,17 @@
 		};
 
 		usb2phy: usb2phy@0xc0a30000 {
-			compatible = "ky,usb2-phy";
+			compatible = "spacemit,usb2-phy";
 			reg = <0x0 0xc0a30000  0x0 0x200>;
-			ky,phy-name = "mv-usb-phy";
-			ky,pll-lock-bypass;
+			spacemit,phy-name = "mv-usb-phy";
+			spacemit,pll-lock-bypass;
 			clocks = <&ccu CLK_USB30>;
 			#phy-cells = <0>;
 			status = "disabled";
 		};
 
 		usbdrd3: usb3@0 {
-			compatible = "ky,x1-dwc3";
+			compatible = "spacemit,k1-x-dwc3";
 			#address-cells = <2>;
 			#size-cells = <2>;
 			resets = <&reset RESET_USB3_0>;
@@ -390,7 +390,7 @@
 		};
 
 		sdhci0: sdh@d4280000 {
-			compatible = "ky,x1-sdhci";
+			compatible = "spacemit,k1x-sdhci";
 			reg = <0x0 0xd4280000 0x0 0x200>;
 			interrupt-parent = <&intc>;
 			interrupts = <99>;
@@ -404,7 +404,7 @@
 		};
 
 		sdhci1: sdh@d4280800 {
-			compatible = "ky,x1-sdhci";
+			compatible = "spacemit,k1x-sdhci";
 			reg = <0x0 0xd4280800 0x0 0x200>;
 			interrupt-parent = <&intc>;
 			interrupts = <100>;
@@ -418,7 +418,7 @@
 		};
 
 		sdhci2: sdh@d4281000 {
-			compatible = "ky,x1-sdhci";
+			compatible = "spacemit,k1x-sdhci";
 			reg = <0x0 0xd4281000 0x0 0x200>;
 			interrupt-parent = <&intc>;
 			interrupts = <101>;
@@ -432,7 +432,7 @@
 		};
 
         i2c0: twsi0@d4010800 {
-			compatible = "ky,i2c";
+			compatible = "spacemit,i2c";
 			reg = <0x0 0xd4010800 0x0 0x38>;
 			clocks = <&ccu CLK_TWSI0>;
 			resets = <&reset RESET_TWSI0>;
@@ -442,7 +442,7 @@
         };
 
         i2c1: twsi1@d4011000 {
-			compatible = "ky,i2c";
+			compatible = "spacemit,i2c";
 			reg = <0x0 0xd4011000 0x0 0x38>;
 			clocks = <&ccu CLK_TWSI1>;
 			resets = <&reset RESET_TWSI1>;
@@ -452,7 +452,7 @@
         };
 
         i2c2: twsi2@d4012000 {
-			compatible = "ky,i2c";
+			compatible = "spacemit,i2c";
 			reg = <0x0 0xd4012000 0x0 0x38>;
 			clocks = <&ccu CLK_TWSI2>;
 			resets = <&reset RESET_TWSI2>;
@@ -462,7 +462,7 @@
         };
 
                 i2c3: twsi3@f0614000 {
-			compatible = "ky,i2c";
+			compatible = "spacemit,i2c";
 			reg = <0x0 0xf0614000 0x0 0x38>;
 			#address-cells = <1>;
 			#size-cells = <0>;
@@ -470,7 +470,7 @@
                 };
 
                 i2c4: twsi4@d4012800 {
-			compatible = "ky,i2c";
+			compatible = "spacemit,i2c";
 			reg = <0x0 0xd4012800 0x0 0x38>;
 			clocks = <&ccu CLK_TWSI4>;
 			resets = <&reset RESET_TWSI4>;
@@ -480,7 +480,7 @@
                 };
 
                 i2c5: twsi5@d4013800 {
-			compatible = "ky,i2c";
+			compatible = "spacemit,i2c";
 			reg = <0x0 0xd4013800 0x0 0x38>;
 			clocks = <&ccu CLK_TWSI5>;
 			resets = <&reset RESET_TWSI5>;
@@ -490,7 +490,7 @@
                 };
 
                 i2c6: twsi6@d4018800 {
-			compatible = "ky,i2c";
+			compatible = "spacemit,i2c";
 			reg = <0x0 0xd4018800 0x0 0x38>;
 			clocks = <&ccu CLK_TWSI6>;
 			resets = <&reset RESET_TWSI6>;
@@ -500,7 +500,7 @@
                 };
 
                 i2c7: twsi7@d401d000 {
-			compatible = "ky,i2c";
+			compatible = "spacemit,i2c";
 			reg = <0x0 0xd401d000 0x0 0x38>;
 			clocks = <&ccu CLK_TWSI7>;
 			resets = <&reset RESET_TWSI7>;
@@ -510,7 +510,7 @@
                 };
 
                 i2c8: twsi8@d401d800 {
-			compatible = "ky,i2c";
+			compatible = "spacemit,i2c";
 			reg = <0x0 0xd401d800 0x0 0x38>;
 			clocks = <&ccu CLK_TWSI8>;
 			resets = <&reset RESET_TWSI8>;
@@ -520,7 +520,7 @@
                 };
 
 		pwm0: pwm@d401a000 {
-			compatible = "ky,x1-pwm";
+			compatible = "spacemit,k1x-pwm";
 			reg = <0x0 0xd401a000 0x0 0x10>;
 			#pwm-cells = <2>;
 			clocks = <&ccu CLK_PWM0>;
@@ -530,7 +530,7 @@
 		};
 
 		pwm1: pwm@d401a400 {
-			compatible = "ky,x1-pwm";
+			compatible = "spacemit,k1x-pwm";
 			reg = <0x0 0xd401a000 0x0 0x10>;
 			#pwm-cells = <2>;
 			clocks = <&ccu CLK_PWM0>;
@@ -540,7 +540,7 @@
 		};
 
 		pwm14: pwm@d4021800 {
-			compatible = "ky,x1-pwm";
+			compatible = "spacemit,k1x-pwm";
 			reg = <0x0 0xd4021800 0x0 0x10>;
 			#pwm-cells = <2>;
 			clocks = <&ccu CLK_PWM14>;
@@ -556,7 +556,7 @@
 		};
 
 		pcie0_rc: pcie@ca000000 {
-			compatible = "x1,dwc-pcie";
+			compatible = "k1x,dwc-pcie";
 			reg = <0x0 0xca000000 0x0 0x00001000>, /* dbi */
 			      <0x0 0xca300000 0x0 0x0001ff24>, /* atu registers */
 			      <0x0 0x80000000 0x0 0x00100000>, /* config space */
@@ -565,7 +565,7 @@
 			      <0x0 0xc0b10000 0x0 0x00001000>, /* phy addr */
 			      <0x0 0xd4282bcc 0x0 0x00000008>, /* conf0 addr */
 			      <0x0 0xc0b10000 0x0 0x00001000>; /* phy0 addr */
-			reg-names = "dbi", "atu", "config", "x1_conf", "phy_ahb", "phy_addr", "conf0_addr", "phy0_addr";
+			reg-names = "dbi", "atu", "config", "k1x_conf", "phy_ahb", "phy_addr", "conf0_addr", "phy0_addr";
 
 			x1,pcie-port = <0>;
 			clocks = <&ccu CLK_PCIE0>;
@@ -602,7 +602,7 @@
 		};
 
 		pcie1_rc: pcie@ca400000 {
-			compatible = "x1,dwc-pcie";
+			compatible = "k1x,dwc-pcie";
 			reg = <0x0 0xca400000 0x0 0x00001000>, /* dbi */
 			      <0x0 0xca700000 0x0 0x0001ff24>, /* atu registers */
 			      <0x0 0x90000000 0x0 0x00100000>, /* config space */
@@ -611,7 +611,7 @@
 			      <0x0 0xc0c10000 0x0 0x00001000>, /* phy addr */
 			      <0x0 0xd4282bcc 0x0 0x00000008>, /* conf0 addr */
 			      <0x0 0xc0b10000 0x0 0x00001000>; /* phy0 addr */
-			reg-names = "dbi", "atu", "config", "x1_conf", "phy_ahb", "phy_addr", "conf0_addr", "phy0_addr";
+			reg-names = "dbi", "atu", "config", "k1x_conf", "phy_ahb", "phy_addr", "conf0_addr", "phy0_addr";
 
 			x1,pcie-port = <1>;
 			clocks = <&ccu CLK_PCIE1>;
@@ -648,7 +648,7 @@
 		};
 
 		pcie2_rc: pcie@ca800000 {
-			compatible = "x1,dwc-pcie";
+			compatible = "k1x,dwc-pcie";
 			reg = <0x0 0xca800000 0x0 0x00001000>, /* dbi */
 			      <0x0 0xcab00000 0x0 0x0001ff24>, /* atu registers */
 			      <0x0 0xa0000000 0x0 0x00100000>, /* config space */
@@ -657,7 +657,7 @@
 			      <0x0 0xc0d10000 0x0 0x00001000>, /* phy addr */
 			      <0x0 0xd4282bcc 0x0 0x00000008>, /* conf0 addr */
 			      <0x0 0xc0b10000 0x0 0x00001000>; /* phy0 addr */
-			reg-names = "dbi", "atu", "config", "x1_conf", "phy_ahb", "phy_addr", "conf0_addr", "phy0_addr";
+			reg-names = "dbi", "atu", "config", "k1x_conf", "phy_ahb", "phy_addr", "conf0_addr", "phy0_addr";
 
 			x1,pcie-port = <2>;
 			clocks = <&ccu CLK_PCIE2>;
@@ -694,7 +694,7 @@
 		};
 
 		spi0: spi0@d4026000 {
-			compatible = "ky,x1-spi";
+			compatible = "spacemit,k1x-spi";
 			reg = <0x0 0xd4026000 0x0 0x30>;
 			clocks = <&ccu CLK_SSPA0>;
 			resets = <&reset RESET_SSPA0>;
@@ -706,7 +706,7 @@
 		};
 
 		spi1: spi1@d4026800 {
-			compatible = "ky,x1-spi";
+			compatible = "spacemit,k1x-spi";
 			reg = <0x0 0xd4026800 0x0 0x30>;
 			clocks = <&ccu CLK_SSPA1>;
 			resets = <&reset RESET_SSPA1>;
@@ -718,7 +718,7 @@
 		};
 
 		spi2: spi2@f0613000 {
-			compatible = "ky,x1-spi";
+			compatible = "spacemit,k1x-spi";
 			reg = <0x0 0xf0614000 0x0 0x30>;
 			clocks = <&ccu CLK_SEC_SSP2>;
 			resets = <&reset RESET_SEC_SSP2>;
@@ -730,7 +730,7 @@
 		};
 
 		spi3: spi3@d401c000 {
-			compatible = "ky,x1-spi";
+			compatible = "spacemit,k1x-spi";
 			reg = <0x0 0xd401c000 0x0 0x30>;
 			clocks = <&ccu CLK_SSP3>;
 			resets = <&reset RESET_SSP3>;
@@ -742,7 +742,7 @@
 		};
 
 		qspi: spi@d420c000 {
-			compatible = "ky,x1-qspi";
+			compatible = "spacemit,k1x-qspi";
 			#address-cells = <1>;
 			#size-cells = <0>;
 			reg = <0x0 0xd420c000 0x0 0x1000>,
@@ -765,7 +765,7 @@
 		};
 
 		efuse: fuse@f0702800 {
-			compatible = "ky,x1-efuse";
+			compatible = "spacemit,k1x-efuse";
 			reg = <0x0 0xf0702800 0x0 0x400>;
 			resets = <&reset RESET_AES>;
 			reset-names = "aes_reset";
@@ -775,7 +775,7 @@
 		};
 
 		dpu: dpu@c0340000 {
-			compatible = "ky,dpu";
+			compatible = "spacemit,dpu";
 			reg = <0x0 0xC0340000 0x0 0x2A000>,
 				  <0x0 0xC0440000 0x0 0x2A000>;
 			reg-names = "dsi", "hdmi";
@@ -798,7 +798,7 @@
 		};
 
 		mipi_dsi: mipi@d421a800 {
-			compatible = "ky,mipi-dsi";
+			compatible = "spacemit,mipi-dsi";
 			reg = <0x0 0xD421A800 0 0x200>;
 			reg-names = "dsi";
 
@@ -830,12 +830,12 @@
 		};
 
 		panel: panel {
-			  compatible = "ky,panel";
+			  compatible = "spacemit,panel";
 			  status = "disabled";
 		};
 
 		hdmi: hdmi@c0400500 {
-			compatible = "ky,hdmi";
+			compatible = "spacemit,hdmi";
 			reg = <0x0 0xC0400500 0x0 0x200>;
 			reg-names = "hdmi";
 			clocks = <&ccu CLK_HDMI>;
@@ -962,7 +962,7 @@
 	};
 
 	watchdog:watchdog@D4080000 {
-		compatible = "ky,x1-wdt";
+		compatible = "spacemit,k1x-wdt";
 		reg = <0x0 0xD4080000 0x0 0x1000>,
 			  <0x0 0xD4051020 0x0 0x4>;
 		clocks = <&ccu CLK_WDT>;

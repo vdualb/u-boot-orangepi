@@ -278,12 +278,12 @@ static const struct dm_display_ops spacemit_mipi_dsi_ops = {
 };
 
 static const struct udevice_id spacemit_mipi_dsi_ids[] = {
-	{ .compatible = "ky,mipi-dsi" },
+	{ .compatible = "spacemit,mipi-dsi" },
 	{ }
 };
 
 U_BOOT_DRIVER(spacemit_mipi_dsi) = {
-	.name = "ky_mipi_dsi",
+	.name = "spacemit_mipi_dsi",
 	.id = UCLASS_DISPLAY,
 	.of_match = spacemit_mipi_dsi_ids,
 	.ops = &spacemit_mipi_dsi_ops,

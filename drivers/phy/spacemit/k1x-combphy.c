@@ -205,7 +205,7 @@ static int spacemit_combphy_probe(struct udevice *dev)
 }
 
 static const struct udevice_id spacemit_combphy_ids[] = {
-	{.compatible = "ky,x1-combphy",},
+	{.compatible = "spacemit,k1x-combphy",},
 	{ /* sentinel */ }
 };
 
@@ -216,7 +216,7 @@ static struct phy_ops spacemit_combphy_ops = {
 };
 
 U_BOOT_DRIVER(k1x_combphy) = {
-	.name	= "x1_combphy",
+	.name	= "k1x_combphy",
 	.id	= UCLASS_PHY,
 	.of_match = spacemit_combphy_ids,
 	.ops = &spacemit_combphy_ops,

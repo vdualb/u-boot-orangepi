@@ -19,9 +19,9 @@ PM853_REGULATOR_BUCK_DESC; PM853_REGULATOR_LDO_DESC; /* PM853_REGULATOR_SWITCH_D
 SY8810L_BUCK_LINER_RANGE;SY8810L_REGULATOR_DESC;
 
 static const char *global_compatible[] = {
-	"ky,pm853",
-	"ky,spm8821",
-	"ky,sy8810l",
+	"spacemit,pm853",
+	"spacemit,spm8821",
+	"spacemit,sy8810l",
 };
 
 void __regulator_desc_find(const char *name, const struct pm8xx_buck_desc **buck_desc,

@@ -8,7 +8,7 @@
 #include "k1-x_spm8821.dtsi"
 
 / {
-	model = "ky x1 orangepi-rv2 board";
+	model = "spacemit x1 orangepi-rv2 board";
 
 	aliases {
 		efuse_power = &ldo_31;
@@ -25,13 +25,13 @@
 	};
 
 	usb2hub: usb2hub {
-		compatible = "ky,usb-hub";
+		compatible = "spacemit,usb-hub";
 		vbus-gpios = <&gpio 123 0>;	/* for usb2 hub output vbus */
 		status = "okay";
 	};
 
 	usb3hub: usb3hub {
-		compatible = "ky,usb-hub";
+		compatible = "spacemit,usb-hub";
 		vbus-gpios = <&gpio 79 0>;	/* gpio_79 for usb3 pwren */
 		status = "okay";
 	};

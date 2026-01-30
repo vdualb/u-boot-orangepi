@@ -268,7 +268,7 @@ static struct wdt_ops pmic_wdt_ops = {
 };
 
 static const struct udevice_id pmic_wdt_ids[] = {
-	{ .compatible = "ky,x1-pm8821-wdt" },
+	{ .compatible = "spacemit,k1x-pm8821-wdt" },
 	{ /* sentinel */ }
 };
 

@@ -236,7 +236,7 @@ static int gpio_k1x_probe(struct udevice *dev)
 }
 
 static const struct udevice_id gpio_k1x_ids[] = {
-	{ .compatible = "ky,x1-gpio" },
+	{ .compatible = "spacemit,k1x-gpio" },
 	{ }
 };
 
@@ -288,7 +288,7 @@ static const struct dm_gpio_ops gpio_k1x_ops = {
 	.set_value		= k1x_gpio_set_value,
 };
 U_BOOT_DRIVER(gpio_k1x) = {
-	.name	= "gpio_x1",
+	.name	= "gpio_k1x",
 	.id	= UCLASS_GPIO,
 	.ops	= &gpio_k1x_ops,
 	.of_match = gpio_k1x_ids,

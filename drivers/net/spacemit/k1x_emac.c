@@ -1226,13 +1226,13 @@ static const struct eth_ops emac_ops = {
 
 static const struct udevice_id emac_ids[] = {
     {
-        .compatible = "ky,x1-emac",
+        .compatible = "spacemit,k1x-emac",
     },
     { }
 };
 
 U_BOOT_DRIVER(k1x_emac) = {
-    .name = "x1_emac",
+    .name = "k1x_emac",
     .id = UCLASS_ETH,
     .of_match = emac_ids,
     .of_to_plat = emac_eth_ofdata_to_platdata,

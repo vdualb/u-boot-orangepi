@@ -206,7 +206,7 @@ static void spacemit_hart_resume(void)
 }
 
 static const struct sbi_hsm_device spacemit_hsm_ops = {
-	.name		= "ky-hsm",
+	.name		= "spacemit-hsm",
 	.hart_start	= spacemit_hart_start,
 	.hart_stop	= spacemit_hart_stop,
 	.hart_suspend	= spacemit_hart_suspend,
@@ -229,7 +229,7 @@ static int spacemit_system_suspend(u32 sleep_type, unsigned long mmode_resume_ad
 }
 
 static struct sbi_system_suspend_device spacemit_system_suspend_ops = {
-	.name = "ky-system-suspend",
+	.name = "spacemit-system-suspend",
 	.system_suspend_check = spacemit_system_suspend_check,
 	.system_suspend = spacemit_system_suspend,
 };
@@ -278,8 +278,10 @@ static bool spacemit_cold_boot_allowed(u32 hartid, const struct fdt_match *match
 }
 
 static const struct fdt_match spacemit_k1_match[] = {
-	{ .compatible = "ky,k1-pro" },
-	{ .compatible = "ky,x1" },
+	{ .compatible = "spacemit,k1-pro" },
+	{ .compatible = "spacemit,k1x" },
+	{ .compatible = "spacemit,k1-x" },
+	{ .compatible = "spacemit,k1" },
 	{ },
 };
 

@@ -390,7 +390,7 @@
 		};
 
 		sdhci0: sdh@d4280000 {
-			compatible = "spacemit,k1x-sdhci";
+			compatible = "spacemit,k1-x-sdhci";
 			reg = <0x0 0xd4280000 0x0 0x200>;
 			interrupt-parent = <&intc>;
 			interrupts = <99>;
@@ -404,7 +404,7 @@
 		};
 
 		sdhci1: sdh@d4280800 {
-			compatible = "spacemit,k1x-sdhci";
+			compatible = "spacemit,k1-x-sdhci";
 			reg = <0x0 0xd4280800 0x0 0x200>;
 			interrupt-parent = <&intc>;
 			interrupts = <100>;
@@ -418,7 +418,7 @@
 		};
 
 		sdhci2: sdh@d4281000 {
-			compatible = "spacemit,k1x-sdhci";
+			compatible = "spacemit,k1-x-sdhci";
 			reg = <0x0 0xd4281000 0x0 0x200>;
 			interrupt-parent = <&intc>;
 			interrupts = <101>;
@@ -525,7 +525,7 @@
 			#pwm-cells = <2>;
 			clocks = <&ccu CLK_PWM0>;
 			resets = <&reset RESET_PWM0>;
-			x1,pwm-disable-fd = <1>;
+			k1x,pwm-disable-fd = <1>;
 			status = "disabled";
 		};
 
@@ -535,7 +535,7 @@
 			#pwm-cells = <2>;
 			clocks = <&ccu CLK_PWM0>;
 			resets = <&reset RESET_PWM0>;
-			x1,pwm-disable-fd = <1>;
+			k1x,pwm-disable-fd = <1>;
 			status = "disabled";
 		};
 
@@ -545,7 +545,7 @@
 			#pwm-cells = <2>;
 			clocks = <&ccu CLK_PWM14>;
 			resets = <&reset RESET_PWM14>;
-			x1,pwm-disable-fd;
+			k1x,pwm-disable-fd;
 			status = "disabled";
 		};
 
@@ -560,14 +560,14 @@
 			reg = <0x0 0xca000000 0x0 0x00001000>, /* dbi */
 			      <0x0 0xca300000 0x0 0x0001ff24>, /* atu registers */
 			      <0x0 0x80000000 0x0 0x00100000>, /* config space */
-			      <0x0 0xd4282bcc 0x0 0x00000008>, /* x1 soc config addr */
+			      <0x0 0xd4282bcc 0x0 0x00000008>, /* k1x soc config addr */
 			      <0x0 0xc0b20000 0x0 0x00001000>, /* phy ahb */
 			      <0x0 0xc0b10000 0x0 0x00001000>, /* phy addr */
 			      <0x0 0xd4282bcc 0x0 0x00000008>, /* conf0 addr */
 			      <0x0 0xc0b10000 0x0 0x00001000>; /* phy0 addr */
 			reg-names = "dbi", "atu", "config", "k1x_conf", "phy_ahb", "phy_addr", "conf0_addr", "phy0_addr";
 
-			x1,pcie-port = <0>;
+			k1x,pcie-port = <0>;
 			clocks = <&ccu CLK_PCIE0>;
 			clock-names = "pcie-clk";
 			resets = <&reset RESET_PCIE0>;
@@ -606,14 +606,14 @@
 			reg = <0x0 0xca400000 0x0 0x00001000>, /* dbi */
 			      <0x0 0xca700000 0x0 0x0001ff24>, /* atu registers */
 			      <0x0 0x90000000 0x0 0x00100000>, /* config space */
-			      <0x0 0xd4282bd4 0x0 0x00000008>, /* x1 soc config addr */
+			      <0x0 0xd4282bd4 0x0 0x00000008>, /* k1x soc config addr */
 			      <0x0 0xc0c20000 0x0 0x00001000>, /* phy ahb */
 			      <0x0 0xc0c10000 0x0 0x00001000>, /* phy addr */
 			      <0x0 0xd4282bcc 0x0 0x00000008>, /* conf0 addr */
 			      <0x0 0xc0b10000 0x0 0x00001000>; /* phy0 addr */
 			reg-names = "dbi", "atu", "config", "k1x_conf", "phy_ahb", "phy_addr", "conf0_addr", "phy0_addr";
 
-			x1,pcie-port = <1>;
+			k1x,pcie-port = <1>;
 			clocks = <&ccu CLK_PCIE1>;
 			clock-names = "pcie-clk";
 			resets = <&reset RESET_PCIE1>;
@@ -652,14 +652,14 @@
 			reg = <0x0 0xca800000 0x0 0x00001000>, /* dbi */
 			      <0x0 0xcab00000 0x0 0x0001ff24>, /* atu registers */
 			      <0x0 0xa0000000 0x0 0x00100000>, /* config space */
-			      <0x0 0xd4282bdc 0x0 0x00000008>, /* x1 soc config addr */
+			      <0x0 0xd4282bdc 0x0 0x00000008>, /* k1x soc config addr */
 			      <0x0 0xc0d20000 0x0 0x00001000>, /* phy ahb */
 			      <0x0 0xc0d10000 0x0 0x00001000>, /* phy addr */
 			      <0x0 0xd4282bcc 0x0 0x00000008>, /* conf0 addr */
 			      <0x0 0xc0b10000 0x0 0x00001000>; /* phy0 addr */
 			reg-names = "dbi", "atu", "config", "k1x_conf", "phy_ahb", "phy_addr", "conf0_addr", "phy0_addr";
 
-			x1,pcie-port = <2>;
+			k1x,pcie-port = <2>;
 			clocks = <&ccu CLK_PCIE2>;
 			clock-names = "pcie-clk";
 			resets = <&reset RESET_PCIE2>;
